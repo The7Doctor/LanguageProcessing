@@ -1,0 +1,36 @@
+Spanish ends in as or ez or o or a  
+Scottishs starts wth mac or mc or ends in on
+Korean if 4 chars or less
+German if it has sh if either last or second to last is r
+French contains la le or ends in er
+Japanese if it starts with y or w ends in wa or ra
+Chinese if it ends with n or g
+Greek ends in os is as ou
+Irish starts with o
+Italian ends in i o
+
+
+
+
+
+
+
+#Arabic if it starts with a or second letter is a
+#Czech start or ends with k as well as having ch or sch
+#Chinese if three chars long its chinese
+#French
+#German
+#Russian
+#Viatnamese second letter is h
+#Spanish
+#Portuguese
+#Polish
+#Korean
+#Japanese
+#Irish
+#Dutch ko or two of a repeating letter like oo
+#Arabic
+#English ends in n
+#Italian
+#Scottish
+#Greek
